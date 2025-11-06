@@ -1,0 +1,557 @@
+2025-10-06 19:06:50.556875: Controller auto-activated.
+2025-10-06 19:07:16.548915: Typed text: Traveling during Diwali can be hectic, and having your boarding pass ready is crucial. Whether it's a printed copy or a digital version on your phone, ensure it's easily accessible. Double-check the flight details, gate number, and boarding time to avoid any last-minute rush. Arriving at the airport with your boarding pass sorted will contribute to a smoother and more enjoyable Diwali journey, allowing you to focus on celebrating the festival of lights.
+2025-10-06 19:07:18.540872: Controller auto-deactivated.
+2025-10-07 10:06:30.063600: Controller auto-activated.
+2025-10-07 10:06:30.421155: Typed text: Jarvis
+2025-10-07 10:06:32.412477: Controller auto-deactivated.
+2025-10-07 10:07:01.923693: Controller auto-activated.
+2025-10-07 10:07:40.469560: Typed text: Hindu festivals are an integral part of Indian culture. They are celebrated with great enthusiasm and fervor. Some of the major Hindu festivals include Diwali, Holi, Dussehra, Navratri, and Janmashtami. These festivals are often associated with mythological stories and legends. They provide an opportunity for people to come together and celebrate their shared heritage. Hindu festivals are marked by colorful decorations, traditional food, and devotional music. They play an important role in promoting social harmony and cultural preservation. Many Hindu festivals are linked to the agricultural cycle and the changing seasons. They are a reminder of the rich and diverse traditions of India.
+2025-10-07 10:07:42.464934: Controller auto-deactivated.
+2025-10-07 10:32:48.228955: Controller auto-activated.
+2025-10-07 10:32:48.684853: Typed text: Aetheria
+2025-10-07 10:32:50.700155: Controller auto-deactivated.
+2025-10-07 10:33:53.562429: Controller auto-activated.
+2025-10-07 10:33:55.125577: Typed text: Lexi, Kai, Astro, Nova, Echo
+2025-10-07 10:33:57.128095: Controller auto-deactivated.
+2025-10-07 10:38:20.527518: Controller auto-activated.
+2025-10-07 10:40:07.796237: Typed text: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern UI</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 1em 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #444;
+            color: #fff;
+            padding: 0.5em 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 0.5em 1em;
+            margin: 0 0.5em;
+            border-radius: 5px;
+            background-color: #555;
+        }
+
+        nav a:hover {
+            background-color: #777;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 2em auto;
+            padding: 1em;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 1em 0;
+            background-color: #333;
+            color: #fff;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Modern Website</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+        <h2>Welcome</h2>
+        <p>This is a basic example of a modern UI layout. Feel free to customize it!</p>
+    </div>
+
+    <footer>
+        &copy; 2023 My Website
+    </footer>
+
+</body>
+</html>
+2025-10-07 10:40:09.781365: Controller auto-deactivated.
+2025-10-07 11:21:20.787088: Controller auto-activated.
+2025-10-07 11:21:28.003721: Typed text: 1. learn a new language 2. read a book 3. watch a documentary 4. start a new hobby like painting or coding 5. try a new recipe
+2025-10-07 11:21:29.987299: Controller auto-deactivated.
+2025-10-07 11:22:16.942978: Controller auto-activated.
+2025-10-07 11:22:23.399371: Typed text: kuch boring kam kaise dur kare. suggestions: ek, drawing kar. do, koi online course kar. teen, dost se baat kar.
+2025-10-07 11:22:25.415128: Controller auto-deactivated.
+2025-10-07 11:23:03.328467: Controller auto-activated.
+2025-10-07 11:23:06.793773: Typed text: à¤¤à¥ à¥à¥à¤¨ à¤à¥à¤ à¤à¤° à¤°à¤¹à¤¾ à¤¹à¥ à¤¯à¤¾ à¤¨à¤¹à¥à¤?
+2025-10-07 11:23:08.795200: Controller auto-deactivated.
+2025-10-07 11:24:37.341385: Controller auto-activated.
+2025-10-07 11:24:54.451250: Typed text: à¤à¤à¤° à¤à¤¿à¤¸à¥ à¤à¥ à¤à¤¿à¤à¤¡à¥ à¤ªà¤¸à¤à¤¦ à¤¨à¤¹à¥à¤ à¤¹à¥à¤, à¤¤à¥ à¤à¤¨à¥à¤¹à¥à¤ à¤¯à¤¹ à¤à¤¹à¤à¤° à¤¬à¥à¤µà¤à¥à¤« à¤¬à¤¨à¤¾à¤ à¤à¤¿ à¤µà¥ 'à¤¹à¤°à¥ à¤°à¤à¤ à¤à¥ à¤à¥à¤²à¥' à¤¹à¥à¤ à¤à¥ à¤à¤ªà¤à¥ à¤¸à¥à¤ªà¤°à¤ªà¤¾à¤µà¤° à¤¦à¥à¤¤à¥ à¤¹à¥à¤! à¤«à¤¿à¤° à¤¦à¥à¤à¥ à¤à¤¿ à¤à¥à¤¯à¤¾ à¤¹à¥à¤¤à¤¾ à¤¹à¥à¥¤ ð
+2025-10-07 11:24:56.434791: Controller auto-deactivated.
+2025-10-07 11:25:46.067957: Controller auto-activated.
+2025-10-07 11:25:47.698931: Typed text: What to do if Mom makes Tinde?
+2025-10-07 11:25:49.711220: Controller auto-deactivated.
+2025-10-07 16:00:35.050902: Controller auto-activated.
+2025-10-07 16:00:59.039420: Typed text: Diwali is the festival of lights. It is celebrated all over India. People decorate their houses with diyas and rangolis. Lakshmi Puja is performed on this day. It is believed that Goddess Lakshmi visits every home on Diwali night. People exchange gifts and sweets. Children burst crackers. It is a time for family and friends to come together. Diwali signifies the victory of good over evil. It is a joyous and auspicious occasion.
+2025-10-07 16:01:01.029438: Controller auto-deactivated.
+2025-10-07 19:45:10.446582: Controller auto-activated.
+2025-10-07 19:45:18.077658: Typed text: Diwali line 1
+Diwali line 2
+Diwali line 3
+Diwali line 4
+Diwali line 5
+Diwali line 6
+Diwali line 7
+Diwali line 8
+Diwali line 9
+Diwali line 10
+2025-10-07 19:45:20.706253: Controller auto-deactivated.
+2025-10-07 19:45:26.527875: Controller auto-activated.
+2025-10-07 19:45:29.053219: Controller auto-activated.
+2025-10-07 19:45:29.779826: Typed text: Diwali lines
+2025-10-07 19:45:31.778907: Controller auto-deactivated.
+2025-10-07 19:45:32.913955: Controller auto-activated.
+2025-10-07 19:45:33.108983: Pressed key: enter
+2025-10-07 19:45:35.126260: Controller auto-deactivated.
+2025-10-07 19:45:37.161960: Controller auto-activated.
+2025-10-07 19:45:37.841215: Typed text: Diwali lines
+2025-10-07 19:45:39.860340: Controller auto-deactivated.
+2025-10-07 19:45:41.202864: Controller auto-activated.
+2025-10-07 19:45:41.419568: Pressed key: enter
+2025-10-07 19:45:43.420563: Controller auto-deactivated.
+2025-10-07 19:45:44.348305: Controller auto-activated.
+2025-10-07 19:45:45.033323: Typed text: Diwali lines
+2025-10-07 19:45:47.055046: Controller auto-deactivated.
+2025-10-07 19:45:48.038216: Controller auto-activated.
+2025-10-07 19:45:48.239749: Pressed key: enter
+2025-10-07 19:45:50.235351: Controller auto-deactivated.
+2025-10-07 19:45:51.299782: Controller auto-activated.
+2025-10-07 19:45:51.958399: Typed text: Diwali lines
+2025-10-07 19:45:53.940721: Controller auto-deactivated.
+2025-10-07 19:45:54.966476: Controller auto-activated.
+2025-10-07 19:45:55.166601: Pressed key: enter
+2025-10-07 19:45:57.177405: Controller auto-deactivated.
+2025-10-07 19:45:58.232574: Controller auto-activated.
+2025-10-07 19:45:58.871559: Typed text: Diwali lines
+2025-10-07 19:46:00.873897: Controller auto-deactivated.
+2025-10-07 19:46:01.096661: Typed text: Diwali is a festival of lights, celebrated in India and around the world. It symbolizes the victory of good over evil, light over darkness, and hope over despair. People decorate their homes with diyas and rangolis. Families exchange gifts and sweets. Fireworks are a major part of the celebration. Diwali is a time for togetherness and joy. It is celebrated on the darkest, new moon night of the Hindu Lunisolar month Kartika. The festival usually lasts for five days. Lakshmi Puja is performed on this day to seek blessings of wealth and prosperity. It is one of the most popular and important festivals in Hinduism.
+2025-10-07 19:46:02.388536: Controller auto-activated.
+2025-10-07 19:46:02.572532: Pressed key: enter
+2025-10-07 19:46:03.095479: Controller auto-deactivated.
+2025-10-07 19:46:04.570484: Controller auto-deactivated.
+2025-10-07 19:46:05.526267: Controller auto-activated.
+2025-10-07 19:46:06.200623: Typed text: Diwali lines
+2025-10-07 19:46:08.216213: Controller auto-deactivated.
+2025-10-07 19:46:10.086366: Controller auto-activated.
+2025-10-07 19:46:10.278627: Pressed key: enter
+2025-10-07 19:46:12.276777: Controller auto-deactivated.
+2025-10-07 19:46:15.157159: Controller auto-activated.
+2025-10-07 19:46:15.856430: Typed text: Diwali lines
+2025-10-07 19:46:17.862358: Controller auto-deactivated.
+2025-10-07 20:04:01.367381: Controller auto-activated.
+2025-10-07 20:04:01.730941: Typed text: YouTube
+2025-10-07 20:04:03.741837: Controller auto-deactivated.
+2025-10-07 20:04:04.672925: Controller auto-activated.
+2025-10-07 20:04:04.898904: Pressed key: enter
+2025-10-07 20:04:06.893648: Controller auto-deactivated.
+2025-10-07 20:10:00.414715: Controller auto-activated.
+2025-10-07 20:10:09.208613: Typed text: Futuristic UI Design Websites:
+
+1. https://www.example.com/futuristic-ui-1
+2. https://www.example.com/futuristic-ui-2
+3. https://www.example.com/futuristic-ui-3
+2025-10-07 20:10:11.186341: Controller auto-deactivated.
+2025-10-08 14:16:58.375706: Controller auto-activated.
+2025-10-08 14:17:00.288438: Typed text: à¤¯à¥à¤à¤¾ à¤¡à¤¿à¤à¤¾à¤à¤¨à¤¿à¤à¤
+2025-10-08 14:17:02.293009: Controller auto-deactivated.
+2025-10-08 15:09:31.349022: Controller auto-activated.
+2025-10-08 15:09:31.741643: Typed text: #E6E6FA
+2025-10-08 15:09:33.741817: Controller auto-deactivated.
+2025-10-08 15:51:41.108986: Controller auto-activated.
+2025-10-08 15:51:47.651582: Typed text: I do not have information about à¤¦à¤¾à¤¦à¥'s health issues. Please provide the information to be typed into Notepad.
+2025-10-08 15:51:49.659050: Controller auto-deactivated.
+2025-10-08 19:07:12.774918: Controller auto-activated.
+2025-10-08 19:07:14.522738: Typed text: à¤®à¥à¤°à¥ à¤¬à¤¾à¤°à¥ à¤®à¥à¤
+2025-10-08 19:07:16.516735: Controller auto-deactivated.
+2025-10-08 19:07:40.394678: Controller auto-activated.
+2025-10-08 19:07:41.936834: Typed text: Jarvis is an AI assistant.
+2025-10-08 19:07:43.938032: Controller auto-deactivated.
+2025-10-08 19:16:12.528755: Controller auto-activated.
+2025-10-08 19:16:41.302670: Typed text: The cost of developing an AI assistant can vary greatly depending on the complexity and features required. A basic AI assistant with limited functionality might cost between $10,000 and $50,000. A more advanced AI assistant with natural language processing, machine learning, and integration with other systems could cost upwards of $100,000 to $500,000 or more. These are rough estimates and the actual cost could be higher or lower depending on the specific requirements and the development team involved.
+2025-10-08 19:16:43.280621: Controller auto-deactivated.
+2025-10-08 19:30:50.686430: Controller auto-activated.
+2025-10-08 19:31:16.795910: Controller auto-activated.
+2025-10-08 19:31:21.094852: Controller auto-activated.
+2025-10-08 19:31:32.883231: Typed text: Diwali, also known as the Festival of Lights, is a major Hindu festival celebrated over five days. It symbolizes the victory of good over evil, light over darkness, and knowledge over ignorance. Houses, shops, and public places are decorated with diyas, candles, and colorful lights. People perform traditional Lakshmi Puja to invoke the goddess of wealth and prosperity. Delicious sweets and savory dishes are prepared and shared among family and friends. Fireworks and crackers are burst to celebrate the joyous occasion. Diwali is a time for family gatherings, exchanging gifts, and strengthening bonds. It is a festival of hope, renewal, and new beginnings. The spirit of Diwali promotes love, harmony, and unity among people.
+2025-10-08 19:31:34.870532: Controller auto-deactivated.
+2025-10-08 19:31:40.271332: Controller auto-activated.
+2025-10-08 19:31:57.269793: Typed text: Diwali is a festival of lights, celebrated in India and other parts of the world. It symbolizes the victory of good over evil, light over darkness, and hope over despair. During Diwali, homes are decorated with colorful lights, candles, and diyas (oil lamps). People exchange gifts, sweets, and greetings with family and friends. Fireworks and firecrackers are also a common sight during the celebrations. Diwali is a time for family gatherings, feasts, and prayers. It is considered an auspicious time to start new ventures and make new beginnings. The festival typically lasts for five days, with each day having its own significance. Diwali is a celebration of joy, prosperity, and togetherness.
+2025-10-08 19:31:59.266908: Controller auto-deactivated.
+2025-10-09 12:11:08.217752: Controller auto-activated.
+2025-10-09 12:11:09.594040: Typed text: // Code for camera access
+2025-10-09 12:11:11.593179: Controller auto-deactivated.
+2025-10-09 12:11:39.384082: Controller auto-activated.
+2025-10-09 12:11:42.096330: Typed text: // Placeholder code for camera access in Notepad
+2025-10-09 12:11:44.094315: Controller auto-deactivated.
+2025-10-09 18:28:20.254894: Controller auto-activated.
+2025-10-09 18:30:19.522372: Typed text: Roadmap to Developing Virtual Assistants:
+
+1.  Learn the Basics:
+    *   Programming Fundamentals: Start with Python, as it's widely used for virtual assistants.
+    *   Natural Language Processing (NLP): Understand concepts like tokenization, stemming, and sentiment analysis.
+    *   Machine Learning (ML): Get familiar with basic ML algorithms for intent recognition and entity extraction.
+
+2.  Choose a Framework/Platform:
+    *   Rasa: An open-source conversational AI framework.
+    *   Dialogflow: A Google-owned platform for building conversational interfaces.
+    *   Microsoft Bot Framework: A comprehensive platform for building bots.
+
+3.  Set Up Your Development Environment:
+    *   Install Python and necessary libraries (e.g., TensorFlow, PyTorch, scikit-learn).
+    *   Choose an IDE (e.g., VS Code, PyCharm).
+
+4.  Build a Simple Virtual Assistant:
+    *   Start with a basic chatbot that can respond to simple greetings and commands.
+    *   Implement intent recognition to understand user input.
+    *   Add entity extraction to identify key information in user queries.
+
+5.  Integrate with APIs:
+    *   Connect your virtual assistant to external APIs to provide real-time information (e.g., weather, news, calendar).
+    *   Use APIs to perform actions like sending emails or setting reminders.
+
+6.  Train and Evaluate Your Assistant:
+    *   Collect data from user interactions to improve the assistant's accuracy.
+    *   Use evaluation metrics to measure the assistant's performance.
+    *   Continuously retrain the model with new data.
+
+7.  Add Advanced Features:
+    *   Implement dialogue management to handle complex conversations.
+    *   Add personalized responses based on user preferences.
+    *   Incorporate voice recognition and text-to-speech capabilities.
+
+8.  Deploy Your Virtual Assistant:
+    *   Deploy to a cloud platform (e.g., AWS, Google Cloud, Azure).
+    *   Integrate with messaging platforms (e.g., Slack, Facebook Messenger).
+
+9.  Stay Updated:
+    *   Keep up with the latest advancements in NLP and ML.
+    *   Explore new frameworks and tools.
+    *   Participate in the AI community.
+2025-10-09 18:30:21.527662: Controller auto-deactivated.
+2025-10-10 13:14:02.010385: Controller auto-activated.
+2025-10-10 13:14:15.258749: Typed text: Diwali is the festival of lights. It is celebrated by Hindus all over the world. People decorate their homes with diyas and lights. They exchange gifts and sweets with family and friends. Diwali symbolizes the victory of good over evil.
+2025-10-10 13:14:17.254761: Controller auto-deactivated.
+2025-10-10 13:16:15.668966: Controller auto-activated.
+2025-10-10 13:16:28.159255: Typed text: Diwali is a festival of lights, celebrated in India. It symbolizes the victory of good over evil. People decorate their homes with diyas and rangolis. Families exchange gifts and sweets. It is a time for joy and togetherness.
+2025-10-10 13:16:30.156799: Controller auto-deactivated.
+2025-10-10 13:20:12.266192: Controller auto-activated.
+2025-10-10 13:20:25.000327: Typed text: Diwali is the festival of lights. It is celebrated in India and by Hindus all over the world. People decorate their homes with diyas and rangolis. They exchange gifts and sweets. It is a time for family and friends to come together.
+2025-10-10 13:20:26.997851: Controller auto-deactivated.
+2025-10-10 13:21:14.244275: Controller auto-activated.
+2025-10-10 13:21:31.134381: Typed text: Diwali is a festival of lights. It is celebrated in India. It is a Hindu festival. People light diyas and candles. They exchange gifts and sweets. Families come together to celebrate. It is a time of joy and happiness. Diwali symbolizes the victory of good over evil. It is a very important festival.
+2025-10-10 13:21:33.126747: Controller auto-deactivated.
+2025-10-10 13:21:34.502340: Controller auto-activated.
+2025-10-10 13:21:35.251278: Typed text: Diwali line 1
+2025-10-10 13:21:37.267314: Controller auto-deactivated.
+2025-10-10 13:21:38.028151: Controller auto-activated.
+2025-10-10 13:21:38.238319: Pressed key: enter
+2025-10-10 13:21:40.251738: Controller auto-deactivated.
+2025-10-10 13:21:41.358535: Controller auto-activated.
+2025-10-10 13:21:42.090609: Typed text: Diwali line 2
+2025-10-10 13:21:44.090680: Controller auto-deactivated.
+2025-10-10 13:21:44.944323: Controller auto-activated.
+2025-10-10 13:21:45.188691: Pressed key: enter
+2025-10-10 13:21:47.183329: Controller auto-deactivated.
+2025-10-10 13:21:47.958273: Controller auto-activated.
+2025-10-10 13:21:48.651001: Typed text: Diwali line 3
+2025-10-10 13:21:50.664110: Controller auto-deactivated.
+2025-10-10 13:21:51.417741: Controller auto-activated.
+2025-10-10 13:21:51.625284: Pressed key: enter
+2025-10-10 13:21:53.606416: Controller auto-deactivated.
+2025-10-10 13:21:54.389431: Controller auto-activated.
+2025-10-10 13:21:55.094241: Typed text: Diwali line 4
+2025-10-10 13:21:57.090240: Controller auto-deactivated.
+2025-10-10 13:21:57.956215: Controller auto-activated.
+2025-10-10 13:21:58.157299: Pressed key: enter
+2025-10-10 13:22:00.153980: Controller auto-deactivated.
+2025-10-10 13:22:00.954245: Controller auto-activated.
+2025-10-10 13:22:02.081888: Typed text: Diwali line 5
+2025-10-10 13:22:04.089053: Controller auto-deactivated.
+2025-10-10 13:22:04.944326: Controller auto-activated.
+2025-10-10 13:22:05.150171: Pressed key: enter
+2025-10-10 13:22:07.144583: Controller auto-deactivated.
+2025-10-10 13:22:07.937938: Controller auto-activated.
+2025-10-10 13:22:08.677766: Typed text: Diwali line 6
+2025-10-10 13:22:10.680668: Controller auto-deactivated.
+2025-10-10 13:22:11.500056: Controller auto-activated.
+2025-10-10 13:22:11.686914: Pressed key: enter
+2025-10-10 13:22:13.686073: Controller auto-deactivated.
+2025-10-10 13:22:14.407082: Controller auto-activated.
+2025-10-10 13:22:15.127886: Typed text: Diwali line 7
+2025-10-10 13:22:17.140412: Controller auto-deactivated.
+2025-10-10 13:22:17.902905: Controller auto-activated.
+2025-10-10 13:22:18.090364: Pressed key: enter
+2025-10-10 13:22:20.090718: Controller auto-deactivated.
+2025-10-11 12:32:24.646836: Controller auto-activated.
+2025-10-11 12:32:35.619407: Typed text: Diwali is the festival of lights. It is celebrated all over India. People decorate their homes with diyas and rangolis. Lakshmi Puja is performed on this day. Sweets and gifts are exchanged.
+2025-10-11 12:32:37.636442: Controller auto-deactivated.
+2025-10-11 12:36:48.003529: Controller auto-activated.
+2025-10-11 12:36:48.613443: Typed text: youtube.com
+2025-10-11 12:36:50.603829: Controller auto-deactivated.
+2025-10-11 12:36:52.243529: Controller auto-activated.
+2025-10-11 12:36:52.446653: Pressed key: enter
+2025-10-11 12:36:54.448545: Controller auto-deactivated.
+2025-10-29 17:08:13.558714: Controller auto-activated.
+2025-10-29 17:08:15.178255: Typed text: Hello! How can I help you today?
+2025-10-29 17:08:17.173812: Controller auto-deactivated.
+2025-10-29 17:08:32.270915: Controller auto-activated.
+2025-10-29 17:08:32.573532: Pressed hotkey: win + d
+2025-10-29 17:08:34.582265: Controller auto-deactivated.
+2025-10-30 14:31:40.895810: Controller auto-activated.
+2025-10-30 14:31:41.190347: Typed text: Jarvis
+2025-10-30 14:31:43.196974: Controller auto-deactivated.
+2025-10-30 14:32:32.770372: Controller auto-activated.
+2025-10-30 14:32:33.239338: Typed text: Instagram
+2025-10-30 14:32:35.242062: Controller auto-deactivated.
+2025-10-30 14:33:53.630237: Controller auto-activated.
+2025-10-30 14:33:53.933785: Pressed hotkey: win + d
+2025-10-30 14:33:55.933172: Controller auto-deactivated.
+2025-10-30 15:40:38.628571: Controller auto-activated.
+2025-10-30 15:40:41.751070: Typed text: I'm here and ready to assist. How can I help you today?
+2025-10-30 15:40:43.762025: Controller auto-deactivated.
+2025-11-01 20:51:37.302565: Controller auto-activated.
+2025-11-01 20:51:38.422734: Typed text: Start writing here...
+2025-11-01 20:51:40.421984: Controller auto-deactivated.
+2025-11-01 20:57:17.193770: Controller auto-activated.
+2025-11-01 20:57:19.810038: Typed text: Which Microsoft application would you like to open?
+2025-11-01 20:57:21.811245: Controller auto-deactivated.
+2025-11-01 21:15:59.455353: Controller auto-activated.
+2025-11-01 21:16:00.867500: Typed text: Mai thik hu, aap kaise hain?
+2025-11-01 21:16:02.863748: Controller auto-deactivated.
+2025-11-01 21:19:04.429768: Controller auto-activated.
+2025-11-01 21:19:08.167678: Typed text: clique: a small, exclusive group of people.
+2025-11-01 21:19:10.173944: Controller auto-deactivated.
+2025-11-01 21:19:12.029536: Controller auto-activated.
+2025-11-01 21:19:16.219220: Typed text: à¤¦à¥ à¤¦à¤¿à¤¨ à¤à¥ à¤à¥à¤à¥à¤à¥ à¤à¥ à¤²à¤¿à¤ à¤à¤ à¤¸à¥à¤²à¤¿à¤ª
+2025-11-01 21:19:18.220660: Controller auto-deactivated.
+2025-11-01 21:19:49.185256: Controller auto-activated.
+2025-11-01 21:19:59.141675: Controller auto-activated.
+2025-11-01 21:20:16.710289: Controller auto-activated.
+2025-11-01 21:20:21.574755: Typed text: To,
+The Principal,
+[School/Company Name],
+[Address]
+
+Subject: Sick Leave Application
+
+Respected Sir/Madam,
+
+I am writing to request a leave of absence from school/work for two days, starting from [Start Date] to [End Date], as I am suffering from [Illness]. I have been advised by the doctor to take rest for these days.
+
+I will be grateful if you grant me leave for the aforementioned period. I will ensure to catch up on any missed work/assignments upon my return.
+
+Thank you for your understanding.
+
+Sincerely,
+[Your Name]
+[Your Class/Designation]
+2025-11-01 21:20:23.571728: Controller auto-deactivated.
+2025-11-01 21:20:28.923805: Typed text: To, 
+The Principal,
+[School/Organization Name],
+[Address]
+
+Date: [Date]
+
+Subject: Leave Application
+
+Respected Sir/Madam,
+
+I am writing to request a leave of absence from school for two days, [Start Date] to [End Date], as I am [Reason for leave].
+
+I assure you that I will catch up on all the missed work as soon as possible. I would be grateful if you could grant me leave for the above-mentioned period.
+
+Thank you for your consideration.
+
+Yours sincerely,
+[Your Name]
+[Class/Designation]
+2025-11-01 21:20:30.920418: Controller auto-deactivated.
+2025-11-01 21:20:56.920905: Typed text: To,
+The Principal,
+[School/Company Name],
+[Address].
+
+Subject: Sick Leave Application
+
+Respected Sir/Madam,
+
+I am writing to request a leave of absence from school/work for two days, starting from [Start Date] to [End Date]. I have been feeling unwell since yesterday and after consulting a doctor, I have been advised to take rest for a couple of days.
+
+I assure you that I will catch up on all the missed work/assignments as soon as I return. I have already informed my colleagues/classmates about my absence and have requested them to keep me updated on any important information.
+
+I am grateful for your understanding and consideration.
+
+Thank you.
+
+Sincerely,
+[Your Name]
+[Your Class/Designation]
+2025-11-03 13:28:49.657537: Controller auto-activated.
+2025-11-03 13:28:51.542017: Typed text: Hello! How can I help you today?
+2025-11-03 13:28:53.531100: Controller auto-deactivated.
+2025-11-03 13:29:25.774743: Controller auto-activated.
+2025-11-03 13:30:09.389398: Typed text: ```python
+import random
+
+def number_guessing_game():
+    """Plays a number guessing game with the user."""
+
+    secret_number = random.randint(1, 100)
+    guess = 0
+    guess_count = 0
+
+    print("Welcome to the Number Guessing Game!")
+    print("I'm thinking of a number between 1 and 100.")
+
+    while guess != secret_number:
+        try:
+            guess = int(input("Take a guess: "))
+            guess_count += 1
+
+            if guess < secret_number:
+                print("Too low!")
+            elif guess > secret_number:
+                print("Too high!")
+            else:
+                print(f"Congratulations! You guessed the number in {guess_count} tries.")
+        except ValueError:
+            print("Invalid input. Please enter a number.")
+
+if __name__ == "__main__":
+    number_guessing_game()
+```
+2025-11-03 13:30:11.389671: Controller auto-deactivated.
+2025-11-03 13:30:32.866511: Controller auto-activated.
+2025-11-03 17:29:01.584853: Controller auto-activated.
+2025-11-03 17:29:05.932298: Controller auto-activated.
+2025-11-03 17:29:07.722685: Typed text: à¤à¥à¤°à¥à¤¸ à¤à¤ à¤à¤¾à¤® à¤à¤° à¤¨à¥à¤à¤ªà¥à¤¡ à¤à¤ªà¤¨ à¤à¤° à¤à¤° à¤à¤¸à¤à¥ à¤à¤à¤¦à¤°
+2025-11-03 17:29:09.717680: Controller auto-deactivated.
+2025-11-03 17:29:24.227580: Typed text: import random
+
+num = random.randint(1, 100)
+
+guess = int(input("Guess a number between 1 and 100: "))
+
+while guess != num:
+    if guess < num:
+        print("Too low!")
+    else:
+        print("Too high!")
+    guess = int(input("Guess again: "))
+
+print("Congratulations! You guessed the number!")
+2025-11-03 17:29:24.863564: Controller auto-activated.
+2025-11-03 17:29:26.242722: Controller auto-deactivated.
+2025-11-03 17:29:38.962567: Typed text: import random
+
+number = random.randint(1, 100)
+
+guess = int(input("Guess a number between 1 and 100: "))
+
+if guess == number:
+    print("Congratulations! You guessed the number.")
+else:
+    print("Sorry, that's not the number. The number was", number)
+2025-11-03 17:29:40.958440: Controller auto-deactivated.
+2025-11-03 17:36:10.697838: Controller auto-activated.
+2025-11-03 17:36:15.263734: Typed text: Hello friends! Mai hu Jarvis, ek AI assistant jise Harshit Rawat ne design kiya hai.
+2025-11-03 17:36:17.277737: Controller auto-deactivated.
+2025-11-03 17:38:09.309371: Controller auto-activated.
+2025-11-03 17:38:42.811416: Typed text: ```python
+import random
+
+def get_random_input():
+  """Gets random input from the user."""
+
+  # Generate a random prompt for the user
+  prompts = [
+      "Enter your name:",
+      "Enter your age:",
+      "Enter your favorite color:",
+      "Enter your city:",
+      "Enter your favorite food:"
+  ]
+  random_prompt = random.choice(prompts)
+
+  # Get input from the user
+  user_input = input(random_prompt + " ")
+  return user_input
+
+def main():
+  """Main function to run the program."""
+  user_input = get_random_input()
+  print("You entered:", user_input)
+
+if __name__ == "__main__":
+  main()
+```
+2025-11-03 17:38:44.820362: Controller auto-deactivated.
+2025-11-05 11:38:00.558807: Controller auto-activated.
+2025-11-05 11:38:01.504918: Typed text: à¤à¥à¤ à¤­à¥
+2025-11-05 11:38:03.504179: Controller auto-deactivated.
+2025-11-05 13:39:34.184845: Controller auto-activated.
+2025-11-05 13:40:10.714460: Typed text: import random
+
+number = random.randint(1, 100)
+
+guesses_left = 7
+
+print("I'm thinking of a number between 1 and 100.")
+
+while guesses_left > 0:
+    try:
+        guess = int(input("What's your guess? "))
+    except ValueError:
+        print("Invalid input. Please enter a number.")
+        continue
+
+    if guess < number:
+        print("Too low!")
+    elif guess > number:
+        print("Too high!")
+    else:
+        print("You got it! The number was", number)
+        break
+
+    guesses_left -= 1
+    print("You have", guesses_left, "guesses left.")
+
+if guesses_left == 0:
+    print("You ran out of guesses. The number was", number)
+2025-11-05 13:40:12.714451: Controller auto-deactivated.
